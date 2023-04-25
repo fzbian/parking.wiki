@@ -1,0 +1,5 @@
+Our code has been developed to participate in a programming olympics where the challenge is to create a parking management system. We have chosen to implement the system using the Go programming language because of its efficiency and scalability. Go has been specifically designed to handle concurrent operations, making it an excellent choice for building high-performance applications.
+
+In addition, we have decided to use MySQL as our database management system because we have extensive experience with it and believe it to be the best option for this project. MySQL is a powerful and reliable database system that is widely used in the industry, making it a great choice for building robust and scalable applications.
+
+Our code is structured following the Model-View-Controller (MVC) architecture, which is a common pattern used in software development. The model represents the data and the business logic of the application, the view is responsible for rendering the user interface, and the controller manages the flow of data between the model and the view. By using this architecture, we have created a modular and scalable system that is easy to maintain and update.
